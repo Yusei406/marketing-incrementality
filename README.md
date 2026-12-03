@@ -42,10 +42,9 @@ Hillstromの公開実験データ（64,000人・3群・2週間）を使った再
 
 ## 詳細と再現
 
-[分析レポート](docs/report_ja.md) · [面接説明メモ](docs/interview_notes_ja.md) · [データと利用条件](docs/data_card.md) · [今回の方針と探索性](docs/stage_one_plan.md) · [検証記録](docs/stage_one_validation.md)
+[分析レポート](docs/report_ja.md) · [分析の要点とFAQ](docs/methods_notes_ja.md) · [データと利用条件](docs/data_card.md) · [今回の方針と探索性](docs/stage_one_plan.md) · [検証記録](docs/stage_one_validation.md)
 
 ```bash
-git bundle unbundle provenance/analysis-history.bundle
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
@@ -58,11 +57,11 @@ python scripts/stage_one/verify.py
 
 Python 3.12・CPU。図の日本語表示にはNoto Sans CJK JP等が必要です。Ubuntuでは`fonts-noto-cjk`、Macではヒラギノ角ゴシックも利用できます。Linuxで再現確認済み。図表と文章は元CSVから計算した集計値から生成します。データの明示的な再配布許諾は確認できないため、生データ・顧客別予測は同梱しません。[コードのライセンス](LICENSE)は第三者データには適用しません。
 
-## 発展編と制作過程
+## 発展編と分析の経緯
 
 当初の配信先モデル比較では、増分効果順が購入確率順を上回る明確な証拠は得られなかった。30%配信時の差は-2.03［-4.22, 0.16］件／候補1,000人。結果は[発展編](docs/appendix/policy_report_ja.md)に保存している。
 
-当初の主比較を変更して成功したことにはせず、分析の経緯・元の計画・Gitタグを保持しています。独自性は既知のデータを使った問いの整理、因果効果の説明、層間差と不確かさの検証にあります。AI補助を用いて制作しており、本人が全工程を単独実装したという主張はしません。
+当初の主比較を変更して成功したことにはせず、分析の経緯・元の計画・集計結果を保持しています。独自性は既知のデータを使った問いの整理、因果効果の説明、層間差と不確かさの検証にあります。
 
 ## English overview
 

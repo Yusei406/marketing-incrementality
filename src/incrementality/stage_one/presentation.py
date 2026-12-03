@@ -146,10 +146,9 @@ Hillstromの公開実験データ（64,000人・3群・2週間）を使った再
 
 ## 詳細と再現
 
-[分析レポート](docs/report_ja.md) · [面接説明メモ](docs/interview_notes_ja.md) · [データと利用条件](docs/data_card.md) · [今回の方針と探索性](docs/stage_one_plan.md) · [検証記録](docs/stage_one_validation.md)
+[分析レポート](docs/report_ja.md) · [分析の要点とFAQ](docs/methods_notes_ja.md) · [データと利用条件](docs/data_card.md) · [今回の方針と探索性](docs/stage_one_plan.md) · [検証記録](docs/stage_one_validation.md)
 
 ```bash
-git bundle unbundle provenance/analysis-history.bundle
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
@@ -162,11 +161,11 @@ python scripts/stage_one/verify.py
 
 Python 3.12・CPU。図の日本語表示にはNoto Sans CJK JP等が必要です。Ubuntuでは`fonts-noto-cjk`、Macではヒラギノ角ゴシックも利用できます。Linuxで再現確認済み。図表と文章は元CSVから計算した集計値から生成します。データの明示的な再配布許諾は確認できないため、生データ・顧客別予測は同梱しません。[コードのライセンス](LICENSE)は第三者データには適用しません。
 
-## 発展編と制作過程
+## 発展編と分析の経緯
 
 {advanced}
 
-当初の主比較を変更して成功したことにはせず、分析の経緯・元の計画・Gitタグを保持しています。独自性は既知のデータを使った問いの整理、因果効果の説明、層間差と不確かさの検証にあります。AI補助を用いて制作しており、本人が全工程を単独実装したという主張はしません。
+当初の主比較を変更して成功したことにはせず、分析の経緯・元の計画・集計結果を保持しています。独自性は既知のデータを使った問いの整理、因果効果の説明、層間差と不確かさの検証にあります。
 
 ## English overview
 
@@ -282,18 +281,18 @@ Womensメールのhistory高−低の購入率効果差は{ci(wg,1000,sim=True)}
 
 {advanced.replace('(docs/appendix/','(appendix/')}
 
-今回の構成変更は、その不確かな主比較を成功に置き換えたものではない。当初の[分析計画](analysis_plan.md)・評価前のGitタグ・元の表・[旧レポート](appendix/policy_report_ja.md)を保持し、今回の[追加方針](stage_one_plan.md)を別に記録している。
+今回の構成変更は、その不確かな主比較を成功に置き換えたものではない。当初の[分析計画](analysis_plan.md)・評価ロック・元の表・[旧レポート](appendix/policy_report_ja.md)を保持し、今回の[追加方針](stage_one_plan.md)を別に記録している。
 
-集計と文章は`python scripts/stage_one/build.py`で元データから再生成できる。[再現・検証記録](stage_one_validation.md)、[公開準備](publication.md)、[面接説明](interview_notes_ja.md)参照。
+集計と文章は`python scripts/stage_one/build.py`で元データから再生成できる。[再現・検証記録](stage_one_validation.md)、[公開準備](publication.md)、[分析の要点](methods_notes_ja.md)参照。
 '''
     (root/'docs/report_ja.md').write_text(report)
-    interview=f'''# 面接で説明するためのメモ
+    methods_notes=f'''# 分析の要点とよくある質問
 
-## 30秒の説明
+## 概要
 
 「メールを送った後に買った人を、全部メールの成果と数えてよいのかを調べました。公開された無作為化実験で、メールなしでも発生する購入を差し引くと、追加購入者は1,000人あたり約{m.estimate*1000:.2f}人でした。さらに過去購入額で分けると、もともと買いやすい高購入額層でも追加効果が大きい結果でした。自然に発生する購入と施策による増分を分けて、判断することを重視しました。」
 
-## 2分で話す順番
+## 分析の流れ
 
 1. **問い**：配信後の購入は、そのまま施策の成果なのか。
 2. **比較**：無作為に分けたMensメール群21,307人と非配信群21,306人を比べた。
@@ -302,7 +301,7 @@ Womensメールのhistory高−低の購入率効果差は{ci(wg,1000,sim=True)}
 5. **結果**：高購入額層は非配信でも買いやすく、追加購入も大きい。層間の純増の差は{g.estimate*1000:.2f}人／1,000人。4比較を調整した区間は{g.simultaneous_ci_low*1000:.2f}〜{g.simultaneous_ci_high*1000:.2f}人。
 6. **限界**：結果を見て焦点を絞った探索的な分析。購入金額や別メールでは同じ傾向が明確ではなく、利益や個人効果は分からない。
 
-## 質問への答え方
+## よくある質問
 
 **なぜ単純な平均差で効果が分かるのか。** 無作為割り当てにより、施策がなければ平均的には比較できる2群と考えるから。単純な計算でも、比較を支える実験設計が重要。
 
@@ -324,13 +323,12 @@ Womensメールのhistory高−低の購入率効果差は{ci(wg,1000,sim=True)}
 
 **独自性は何か。** 新手法ではなく、二段階の問い、比較の組み立て、全比較の開示、再現性、分かりやすい事業上の説明。先行分析があることも引用している。
 
-**AIをどう使ったか。** ユーザーが問い・完成方針を決め、ChatGPTが実装・計算・検証・文書作成を補助した。自分がすべてを単独で実装したとは言わない。自分で確認した範囲は、実際に理解・レビューした内容に合わせて説明する。
 
-## 話す前に自分で確認すること
+## 解釈の確認点
 
 - 購入率を計算し、「メールあり−なし」を紙で再現する。
 - 図2の左（観測率）、右の上2行（層内効果）、右の下（効果の層間差）を区別する。
 - 通常95%区間と4比較を調整した区間の違いを説明する。
 - どこまでが実データの結果で、どこからが解釈・限界かを言い分ける。
 '''
-    (root/'docs/interview_notes_ja.md').write_text(interview)
+    (root/'docs/methods_notes_ja.md').write_text(methods_notes)

@@ -1,25 +1,9 @@
-# GitHub公開記録
+# 公開内容と再現方法
 
-公開先：https://github.com/Yusei406/marketing-incrementality
+公開対象は分析コード・集計結果・図・方法の説明。生データ・顧客別ファイル・学習済みモデルは同梱しない。
 
-2026-12-03、本人の公開指示に基づきPublicリポジトリを作成。GitHub連携からコード・図表・文書を登録する。通常のGit pushはCLI認証がないため使用していない。
+READMEに従って元データを取得し、`python scripts/stage_one/build.py` で集計・図表・文章を再生成する。整合性は `python scripts/stage_one/verify.py` で確認する。
 
-## 分析履歴の保存
+元の分析計画、設定、評価ロック、方策比較の集計結果は保持し、`provenance/baseline_checksums.json` のSHA-256と照合する。元のGit履歴を取り込む必要はない。この照合はファイルの不変性を確認するもので、事前登録や第三者による事前公開の証明ではない。
 
-GitHub上の公開コミットと、ローカルで評価前から保存した分析コミットは別の履歴となる。元の分析履歴と全4タグは `provenance/analysis-history.bundle` に保存した。これは元の履歴の保全であり、GitHub上で事前公開していたことを意味しない。
-
-READMEの再現手順の最初に次を実行し、照合に必要な元コミットを取り込む。
-
-```bash
-git bundle unbundle provenance/analysis-history.bundle
-```
-
-元のタグも付いた独立リポジトリとして確認する場合：
-
-```bash
-git clone provenance/analysis-history.bundle ../marketing-analysis-history
-```
-
-現行文書の再生成は `python scripts/stage_one/build.py` を使う。元の `run_analysis.py report` は当初版の文章を生成するため、最後に現行版の生成を行うこと。
-
-公開対象に生データ・顧客別ファイル・モデル・認証情報を含めない。既存の卒論リポジトリは変更していない。
+旧版の文章生成は `scripts/run_analysis.py report`、現行版は `scripts/stage_one/build.py`。旧版を実行した場合は最後に現行版を再生成する。

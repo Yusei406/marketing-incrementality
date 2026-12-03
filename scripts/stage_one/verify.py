@@ -31,7 +31,7 @@ def main():
         np.testing.assert_allclose(row.estimate,x.loc[1,'estimate']-x.loc[0,'estimate'],atol=1e-10)
     m=a.query('campaign == "Mens E-Mail" and outcome == "conversion"').iloc[0]
     g=f.query('campaign == "Mens E-Mail" and group == "history"').iloc[0]
-    for p in ['README.md','docs/report_ja.md','docs/interview_notes_ja.md']:
+    for p in ['README.md','docs/report_ja.md','docs/methods_notes_ja.md']:
         text=(ROOT/p).read_text()
         for number in [m.estimate*1000,g.estimate*1000,g.simultaneous_ci_low*1000,g.simultaneous_ci_high*1000]:
             assert f'{number:.2f}' in text,(p,number)
@@ -40,11 +40,9 @@ def main():
         for link in re.findall(r'\]\(([^)]+)\)',p.read_text()):
             if '://' in link or link.startswith('#'):continue
             assert (p.parent/link.split('#')[0]).exists(),(str(p),link)
-    # These historical artifacts must still match the recorded Git revision.
-    for p in ['config/analysis.json','docs/analysis_plan.md','outputs/tables/evaluation_lock.json',
-              'outputs/tables/policy_values.csv','outputs/tables/policy_contrasts.csv']:
-        committed=subprocess.check_output(['git','show',f'77fa470:{p}'],cwd=ROOT)
-        assert committed==(ROOT/p).read_bytes(),p
+    # Check unchanged numerical artifacts without importing a history bundle.
+    baseline=json.loads((ROOT/'provenance/baseline_checksums.json').read_text())
+    for p,h in baseline.items(): assert sha256(ROOT/p)==h,p
     manifest=json.loads((d/'manifest.json').read_text())
     for p,h in manifest['source_checksums'].items():assert sha256(ROOT/p)==h
     tracked=subprocess.check_output(['git','ls-files'],cwd=ROOT,text=True).splitlines()

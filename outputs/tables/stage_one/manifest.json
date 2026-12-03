@@ -12,6 +12,6 @@
   "source_checksums": {
     "src/incrementality/stage_one/__init__.py": "1c3ed7f096204b21a7227843ea499b1d0cff2bbcc0da746a110304f192f1de97",
     "src/incrementality/stage_one/analysis.py": "bfb672d1f8d0239a018070dcc0a6d8b6f41a2a26eed08662468a870027e937cb",
-    "src/incrementality/stage_one/presentation.py": "24b1534ed1ef61752eb388e7d29d9bd2c21c339fbf7f53b1d64b28ba244ca73e"
+    "src/incrementality/stage_one/presentation.py": "e932e1677d7023729a370872c18b293f3aa4845ddb0552a2b80468a2f1cceefb"
   }
 }

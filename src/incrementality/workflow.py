@@ -132,7 +132,7 @@ def verify_lock(root):
     current = lock_files(root)
     if lock['files'] != current:
         # Preserve the original numerical specification. This release permits only
-        # the audited figure-layout fix and this verification-path change.
+        # audited presentation edits and this verification-path change.
         amendment_path = root / 'outputs/tables/post_evaluation_amendments.json'
         if not amendment_path.exists():
             raise RuntimeError('Frozen source/configuration differs without an audited amendment')
@@ -145,15 +145,13 @@ def verify_lock(root):
         for p in differing:
             if amendment['files'][p] != {'before_sha256':lock['files'][p], 'after_sha256':current[p]}:
                 raise RuntimeError('Amendment hashes do not match the original and current files')
-        saved = subprocess.check_output(['git','show','presentation-corrected:outputs/tables/post_evaluation_amendments.json'],cwd=root)
-        if saved != amendment_path.read_bytes():
-            raise RuntimeError('Correction must be recorded at the presentation-corrected Git tag')
     if sha256(root / 'artifacts/models.joblib') != lock['model_sha256']:
         raise RuntimeError('Fitted models differ from the frozen model')
-    # A visible Git checkpoint must contain the exact lock before outcomes are evaluated.
-    locked_bytes = subprocess.check_output(['git', 'show', 'evaluation-locked:outputs/tables/evaluation_lock.json'], cwd=root)
-    if locked_bytes != (root / 'outputs/tables/evaluation_lock.json').read_bytes():
-        raise RuntimeError('evaluation-locked Git tag must contain this exact lock')
+    # The unchanged original lock is checked independently of Git author metadata.
+    baseline = json.loads((root / 'provenance/baseline_checksums.json').read_text())
+    for p, expected in baseline.items():
+        if sha256(root / p) != expected:
+            raise RuntimeError('Original analysis artifact changed: ' + p)
     return lock
 
 

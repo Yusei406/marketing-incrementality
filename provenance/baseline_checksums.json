@@ -1,0 +1,7 @@
+{
+  "config/analysis.json": "78b5929bd70f22f77b4fcdc6f0fe908d5b83cecdfa4a2fc607df45f16505cfad",
+  "docs/analysis_plan.md": "c81271f288c70ac652572c8bc3ef8562225e01e9a88cd0ac7bee3167b39208e3",
+  "outputs/tables/evaluation_lock.json": "1ec8663b44975898ab3f58f1ddd22298b189e0c3bb981b68594e5605c5207bb6",
+  "outputs/tables/policy_values.csv": "da7241bcec01dd64e29301ce3c9a178e51823882d55c09be28c867bcc3722ea7",
+  "outputs/tables/policy_contrasts.csv": "db6b59aa9bfc439a7d85bfae491600bcdf45d7f54812b73fc2f851ce3503b8e8"
+}

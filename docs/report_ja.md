@@ -127,6 +127,6 @@ Womensメールのhistory高−低の購入率効果差は-0.09［-4.20, 4.03］
 
 当初の配信先モデル比較では、増分効果順が購入確率順を上回る明確な証拠は得られなかった。30%配信時の差は-2.03［-4.22, 0.16］件／候補1,000人。結果は[発展編](appendix/policy_report_ja.md)に保存している。
 
-今回の構成変更は、その不確かな主比較を成功に置き換えたものではない。当初の[分析計画](analysis_plan.md)・評価前のGitタグ・元の表・[旧レポート](appendix/policy_report_ja.md)を保持し、今回の[追加方針](stage_one_plan.md)を別に記録している。
+今回の構成変更は、その不確かな主比較を成功に置き換えたものではない。当初の[分析計画](analysis_plan.md)・評価ロック・元の表・[旧レポート](appendix/policy_report_ja.md)を保持し、今回の[追加方針](stage_one_plan.md)を別に記録している。
 
-集計と文章は`python scripts/stage_one/build.py`で元データから再生成できる。[再現・検証記録](stage_one_validation.md)、[公開準備](publication.md)、[面接説明](interview_notes_ja.md)参照。
+集計と文章は`python scripts/stage_one/build.py`で元データから再生成できる。[再現・検証記録](stage_one_validation.md)、[公開準備](publication.md)、[分析の要点](methods_notes_ja.md)参照。
