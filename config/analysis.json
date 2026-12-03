@@ -1,0 +1,19 @@
+{
+  "seed": 20261203,
+  "test_fraction": 0.3,
+  "arms": ["Mens E-Mail", "Womens E-Mail", "No E-Mail"],
+  "comparisons": ["Mens E-Mail", "Womens E-Mail"],
+  "control": "No E-Mail",
+  "propensity": 0.5,
+  "primary_outcome": "conversion",
+  "secondary_outcome": "spend",
+  "primary_q": 0.3,
+  "q_grid": [0.1, 0.2, 0.3, 0.5, 0.7, 1.0],
+  "C_grid": [0.01, 0.1, 1.0, 10.0],
+  "cv_folds": 5,
+  "bootstrap_replicates": 2000,
+  "stability_replicates": 3,
+  "stability_fraction": 0.8,
+  "features": ["recency", "history", "mens", "womens", "zip_code", "newbie", "channel"],
+  "original_sha256": "0e5893329d8b93cefecc571777672028290ab69865718020c78c7284f291aece"
+}

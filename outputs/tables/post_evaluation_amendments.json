@@ -1,0 +1,14 @@
+{
+  "reason": "Post-evaluation presentation-only correction: move Figure 03 interval note away from legend. Verification records the exception without replacing the original lock.",
+  "numerical_analysis_changed": false,
+  "files": {
+    "src/incrementality/presentation.py": {
+      "before_sha256": "f9b545a70edaee0b3bc4289e57fc522458e618c0b5fc61663e0c2dd9428bbc78",
+      "after_sha256": "9071b300a3d998311af1c7ca895d284f2ea8e860a210966af3fddf0095c1eb8a"
+    },
+    "src/incrementality/workflow.py": {
+      "before_sha256": "4f2a3f34fcfa081914d8cc2bb9f25a5e81b8a7aa66b8c3123562522eacd01769",
+      "after_sha256": "132b98e77c3fc6854640fe289a856d2030d12c73d54a4d0fb16d3d411c465204"
+    }
+  }
+}

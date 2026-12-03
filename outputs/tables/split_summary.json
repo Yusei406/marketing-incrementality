@@ -1,0 +1,24 @@
+{
+  "seed": 20261203,
+  "algorithm": "per-arm default_rng(SeedSequence.spawn), ceil(n*0.3)",
+  "raw_sha256": "0e5893329d8b93cefecc571777672028290ab69865718020c78c7284f291aece",
+  "split_manifest_sha256": "d57e2f8bf8942f5591e7f1b0570c00307464dafc5e700b5c6c84254512145486",
+  "counts": {
+    "Mens E-Mail": {
+      "development": 14914,
+      "final": 6393
+    },
+    "No E-Mail": {
+      "development": 14914,
+      "final": 6392
+    },
+    "Womens E-Mail": {
+      "development": 14970,
+      "final": 6417
+    }
+  },
+  "id_hashes": {
+    "development": "28962cbaa490e6a20142615e0a1c778188ca200347e1e1ef12fdb480342b1aec",
+    "final": "88239c57f08d2f38b023dbff3391d3b63518b2822efed388fa51cb501494e235"
+  }
+}

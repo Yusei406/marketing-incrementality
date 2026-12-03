@@ -1,0 +1,10 @@
+{
+  "evaluation_lock_sha256": "1ec8663b44975898ab3f58f1ddd22298b189e0c3bb981b68594e5605c5207bb6",
+  "model_sha256": "b02565dcaa2d81fc9415751a36b88b9bb3c87ce30a9a91b0f2da4672d8d8a422",
+  "seed": 20261203,
+  "bootstrap_replicates": 2000,
+  "evaluation_seconds": 0.8130861190002179,
+  "python": "3.12.16",
+  "threads": 1,
+  "note": "CPU, fixed trained policies, conditional evaluation uncertainty."
+}

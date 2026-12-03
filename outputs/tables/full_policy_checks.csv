@@ -1,0 +1,5 @@
+campaign,outcome,sample,all_ipw_unscaled,direct_ipw_unscaled,group_mean_difference_unscaled,none_unscaled,propensity,n_candidates
+Mens E-Mail,conversion,final_only,0.00688306609308,0.00688306609308,0.00688181809461,0,0.5,12785
+Mens E-Mail,spend,final_only,0.795582323035,0.795582323035,0.795430733063,0,0.5,12785
+Womens E-Mail,conversion,final_only,0.00249824342259,0.00249824342259,0.00247570156946,0,0.5,12809
+Womens E-Mail,spend,final_only,0.233431181201,0.233431181201,0.230750648553,0,0.5,12809

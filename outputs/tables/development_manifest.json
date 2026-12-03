@@ -1,0 +1,26 @@
+{
+  "features": [
+    "recency",
+    "history",
+    "mens",
+    "womens",
+    "zip_code",
+    "newbie",
+    "channel"
+  ],
+  "fit_id_sha256": "28962cbaa490e6a20142615e0a1c778188ca200347e1e1ef12fdb480342b1aec",
+  "final_id_sha256": "88239c57f08d2f38b023dbff3391d3b63518b2822efed388fa51cb501494e235",
+  "history_medians": {
+    "Mens E-Mail": 157.22,
+    "Womens E-Mail": 159.72
+  },
+  "model_sha256": "b02565dcaa2d81fc9415751a36b88b9bb3c87ce30a9a91b0f2da4672d8d8a422",
+  "selected_C": {
+    "Mens E-Mail": 0.01,
+    "Womens E-Mail": 0.1,
+    "No E-Mail": 0.1
+  },
+  "development_seconds": 2.878999671999736,
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+}

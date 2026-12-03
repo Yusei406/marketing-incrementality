@@ -1,0 +1,4 @@
+arm,C,n,events,oof_log_loss,oof_brier,oof_auc,baseline_log_loss,baseline_brier,observed_rate,oof_mean_probability,note
+Mens E-Mail,0.01,14914,194,0.0689145667967,0.0128253003919,0.588303836564,0.0694062458438,0.012838716107,0.013007912029,0.0130080388365,Development diagnostics reuse C-selection folds; not independent performance.
+Womens E-Mail,0.1,14970,144,0.0539168784788,0.00952159812982,0.581819242097,0.0542449990897,0.0095267187682,0.00961923847695,0.0096184003694,Development diagnostics reuse C-selection folds; not independent performance.
+No E-Mail,0.1,14914,93,0.0370601584133,0.00618731479883,0.648203326724,0.0378792393744,0.00619688212328,0.00623575164275,0.00623234266704,Development diagnostics reuse C-selection folds; not independent performance.

@@ -1,0 +1,13 @@
+campaign,repeat,policy,selected_overlap_fraction,jaccard,evaluation_set
+Mens E-Mail,1,uplift,0.673223066607,0.507412398922,development features; not held-out performance
+Mens E-Mail,1,purchase,0.908247653107,0.831917289385,development features; not held-out performance
+Mens E-Mail,2,uplift,0.724184175235,0.567624386826,development features; not held-out performance
+Mens E-Mail,2,purchase,0.918529280286,0.849333471117,development features; not held-out performance
+Mens E-Mail,3,uplift,0.551519892713,0.380757657588,development features; not held-out performance
+Mens E-Mail,3,purchase,0.885225748771,0.794085213033,development features; not held-out performance
+Womens E-Mail,1,uplift,0.897490239822,0.814042897612,development features; not held-out performance
+Womens E-Mail,1,purchase,0.911656441718,0.837655016911,development features; not held-out performance
+Womens E-Mail,2,uplift,0.909983268265,0.834834220221,development features; not held-out performance
+Womens E-Mail,2,purchase,0.897936419409,0.814777327935,development features; not held-out performance
+Womens E-Mail,3,uplift,0.775683212493,0.633564139942,development features; not held-out performance
+Womens E-Mail,3,purchase,0.85789180145,0.751147573005,development features; not held-out performance

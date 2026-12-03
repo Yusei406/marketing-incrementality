@@ -1,0 +1,17 @@
+{
+  "raw_sha256": "0e5893329d8b93cefecc571777672028290ab69865718020c78c7284f291aece",
+  "scope": "Retrospective focus; original results retained",
+  "original_evaluation_lock_sha256": "1ec8663b44975898ab3f58f1ddd22298b189e0c3bb981b68594e5605c5207bb6",
+  "history_cutoffs": {
+    "Mens E-Mail": 157.22,
+    "Womens E-Mail": 159.72
+  },
+  "conversion_family_size": 4,
+  "holm_pvalue_method": "two-sided normal tests, Holm step-down",
+  "simultaneous_interval_method": "normal Bonferroni family-wise 95%",
+  "source_checksums": {
+    "src/incrementality/stage_one/__init__.py": "1c3ed7f096204b21a7227843ea499b1d0cff2bbcc0da746a110304f192f1de97",
+    "src/incrementality/stage_one/analysis.py": "bfb672d1f8d0239a018070dcc0a6d8b6f41a2a26eed08662468a870027e937cb",
+    "src/incrementality/stage_one/presentation.py": "24b1534ed1ef61752eb388e7d29d9bd2c21c339fbf7f53b1d64b28ba244ca73e"
+  }
+}

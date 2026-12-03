@@ -1,0 +1,22 @@
+{
+  "pre_evaluation_parent_commit": "25172a9f628bdf7d27b4f122aaf636f78e92baab",
+  "files": {
+    "config/analysis.json": "78b5929bd70f22f77b4fcdc6f0fe908d5b83cecdfa4a2fc607df45f16505cfad",
+    "docs/analysis_plan.md": "c81271f288c70ac652572c8bc3ef8562225e01e9a88cd0ac7bee3167b39208e3",
+    "outputs/tables/development_manifest.json": "a7d14aca1e62aed1b98f31733a570e3556d9f3b6b358c0018a01260c87373290",
+    "outputs/tables/split_summary.json": "e563ebc160aaf689b80019bacc1574583acc63087d61d92e570ebd9c38b853c9",
+    "src/incrementality/__init__.py": "e19614ffd1031e41603e6ae51066c39964a31946cd7e94c2eba5874717ed6758",
+    "src/incrementality/data.py": "f098a7a6187eb46f769a35ad135cc2351f19bb67597289d5b11bd251f6e10e57",
+    "src/incrementality/model.py": "47eeadcb0082191a17f2b0c6efb2031db2e6cf9597ce56692508e8512f2ae73c",
+    "src/incrementality/presentation.py": "f9b545a70edaee0b3bc4289e57fc522458e618c0b5fc61663e0c2dd9428bbc78",
+    "src/incrementality/statistics.py": "06b3c3daa28674e5071c04851eef3b604bb44de84099d74509eb66bf1525292d",
+    "src/incrementality/workflow.py": "4f2a3f34fcfa081914d8cc2bb9f25a5e81b8a7aa66b8c3123562522eacd01769",
+    "scripts/download_data.py": "8d172cedab45b2c1eed35df6ee2a5eddea5c77d04d4309e6cafc37ffe961cda2",
+    "scripts/run_analysis.py": "6cf56bd98c83ac1e921957d488f6e099969e74a43abff751cbc91de410d7447f",
+    "scripts/verify_results.py": "154387b5e79c9b83f1ab3e01c1eaf4c0ee63ce9f7539de7582fdb8163b59d105",
+    "tests/test_leakage.py": "bb27184b806b57feb44b0c96e8a553af70d1e86b1b7027240dfcca7d877e8e02",
+    "tests/test_statistics.py": "47d364baf20144b8d10e3adfe768b2b36d8cc42c19e2ed5ed61ffc9fb75a24e6"
+  },
+  "model_sha256": "b02565dcaa2d81fc9415751a36b88b9bb3c87ce30a9a91b0f2da4672d8d8a422",
+  "status": "Specification and fitted models locked before final evaluation"
+}

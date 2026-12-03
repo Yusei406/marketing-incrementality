@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this project, cite this repository and the original Hillstrom data source."
+title: "Marketing incrementality: observed purchases and incremental effects"
+authors:
+  - family-names: Nozawa
+    given-names: Yusei
+version: 0.2.0
+date-released: 2026-12-03
+license: MIT
+abstract: "A reanalysis of the Hillstrom randomized email experiment: average effects and exploratory historical-spend heterogeneity, with the original held-out targeting comparison retained as an appendix. AI-assisted implementation."

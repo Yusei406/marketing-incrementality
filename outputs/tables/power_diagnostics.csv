@@ -1,0 +1,3 @@
+campaign,development_n,development_events_treated,development_events_control,expected_final_n,development_rate_treated,development_rate_control,ate_mde_per_1000,policy_disagreement_share_development,policy_difference_mde_homogeneous_scenario_per_1000,interpretation
+Mens E-Mail,29828,194,93,12785,0.013007912029,0.00623575164275,4.83443276374,0.385543784364,3.01820824324,"Approximation: alpha .05, power .8; policy scenario assumes homogeneous arm rates."
+Womens E-Mail,29884,144,93,12809,0.00961923847695,0.00623575164275,4.3888216879,0.243140141882,2.17356455384,"Approximation: alpha .05, power .8; policy scenario assumes homogeneous arm rates."

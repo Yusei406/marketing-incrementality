@@ -1,0 +1,21 @@
+{
+  "retrieved_at_utc": "2026-12-02T20:32:37.201100+00:00",
+  "source_url": "http://www.minethatdata.com/Kevin_Hillstrom_MineThatData_E-MailAnalytics_DataMiningChallenge_2008.03.20.csv",
+  "resolved_url": "http://www.minethatdata.com/Kevin_Hillstrom_MineThatData_E-MailAnalytics_DataMiningChallenge_2008.03.20.csv",
+  "source_filename": "Kevin_Hillstrom_MineThatData_E-MailAnalytics_DataMiningChallenge_2008.03.20.csv",
+  "local_filename": "hillstrom.csv",
+  "bytes": 3964977,
+  "sha256": "0e5893329d8b93cefecc571777672028290ab69865718020c78c7284f291aece",
+  "failed_attempts": [
+    {
+      "url": "https://www.minethatdata.com/Kevin_Hillstrom_MineThatData_E-MailAnalytics_DataMiningChallenge_2008.03.20.csv",
+      "error": "HTTP Error 503: Service Unavailable"
+    }
+  ],
+  "mirror_check": {
+    "url": "https://hillstorm1.s3.us-east-2.amazonaws.com/hillstorm_no_indices.csv.gz",
+    "sha256_gzip": "bab6578f60db5d792f1c2372c502f029152a5249cf5ea84390f3b7f885d7234f",
+    "same_values_and_row_order": true,
+    "bytes": 443070
+  }
+}
